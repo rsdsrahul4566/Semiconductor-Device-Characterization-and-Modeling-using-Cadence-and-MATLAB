@@ -127,10 +127,23 @@ plot(vgs, gmid); title('VGS vs GM/Id');
 ## 🎥 Complete Presentation
 
 <div align="center">
-  <a href="./Gm_over_id.pptx" download>
+  <a href="https://docs.google.com/presentation/d/1-0jhx-U3N6cgNTzoLPHJ-ClEuwOa9run/edit?usp=drive_link&ouid=113667438602278727654&rtpof=true&sd=true">
     <img src="https://img.shields.io/badge/📥_Download_Complete_Presentation-PowerPoint-D83B01?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="GM/Id Presentation" />
   </a>
   <p><strong>Click above to download the complete presentation with detailed analysis and plots</strong></p>
 </div>
 
+---
+
+## 📞 Contact & Collaboration
+
+- 📧 Email: rsdsrahul45665@gmail.com  
+- 🐙 Linkedin: https://www.linkedin.com/in/rahulkumar4566
+<div align="center">
+  <h3>Project Chetna Presentation</h3>
+  <a href="https://www.linkedin.com/in/rahulkumar4566">
+    <img src="https://img.shields.io/badge/LinkedIN URL-blue?style=for-the-badge&logo=googledocs&logoColor=white" alt="" />
+  </a>
+
+</div>
 ---
