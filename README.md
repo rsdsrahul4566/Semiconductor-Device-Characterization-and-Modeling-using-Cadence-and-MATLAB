@@ -140,10 +140,9 @@ plot(vgs, gmid); title('VGS vs GM/Id');
 - 📧 Email: rsdsrahul45665@gmail.com  
 - 🐙 Linkedin: https://www.linkedin.com/in/rahulkumar4566
 <div align="center">
-  <h3>Project Chetna Presentation</h3>
+
   <a href="https://www.linkedin.com/in/rahulkumar4566">
     <img src="https://img.shields.io/badge/LinkedIN URL-blue?style=for-the-badge&logo=googledocs&logoColor=white" alt="" />
   </a>
 
 </div>
----
